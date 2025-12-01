@@ -1,0 +1,13 @@
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\bin\Debug\net8.0\Store.Shared.deps.json
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\bin\Debug\net8.0\Store.Shared.dll
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\bin\Debug\net8.0\Store.Shared.pdb
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.AssemblyInfoInputs.cache
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.AssemblyInfo.cs
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.csproj.CoreCompileInputs.cache
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.dll
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\refint\Store.Shared.dll
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.pdb
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\ref\Store.Shared.dll
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.sourcelink.json
+D:\Route\Back-End\C#\WebAPI\Store\Store.Shared\obj\Debug\net8.0\Store.Shared.csproj.AssemblyReference.cache

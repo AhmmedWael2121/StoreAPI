@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Route\\Back-End\\C#\\WebAPI\\Store\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3BB3C2-4491-4205-95D3-7640DACFFC15}|Store.Web\\Store.Web.csproj|d:\\route\\back-end\\c#\\webapi\\store\\store.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4F3BB3C2-4491-4205-95D3-7640DACFFC15}|Store.Web\\Store.Web.csproj|solutionrelative:store.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6072AFF6-4C9E-48D7-9C47-DC8F1604B2C3}|Store.Service\\Store.Service.csproj|d:\\route\\back-end\\c#\\webapi\\store\\store.service\\specifications\\orders\\orderwithpaymentintentspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6072AFF6-4C9E-48D7-9C47-DC8F1604B2C3}|Store.Service\\Store.Service.csproj|solutionrelative:store.service\\specifications\\orders\\orderwithpaymentintentspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 373,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderWithPaymentIntentSpecification.cs",
+              "DocumentMoniker": "D:\\Route\\Back-End\\C#\\WebAPI\\Store\\Store.Service\\Specifications\\Orders\\OrderWithPaymentIntentSpecification.cs",
+              "RelativeDocumentMoniker": "Store.Service\\Specifications\\Orders\\OrderWithPaymentIntentSpecification.cs",
+              "ToolTip": "D:\\Route\\Back-End\\C#\\WebAPI\\Store\\Store.Service\\Specifications\\Orders\\OrderWithPaymentIntentSpecification.cs",
+              "RelativeToolTip": "Store.Service\\Specifications\\Orders\\OrderWithPaymentIntentSpecification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:49:54.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Route\\Back-End\\C#\\WebAPI\\Store\\Store.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Store.Web\\appsettings.json",
+              "ToolTip": "D:\\Route\\Back-End\\C#\\WebAPI\\Store\\Store.Web\\appsettings.json",
+              "RelativeToolTip": "Store.Web\\appsettings.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-22T22:46:54.688Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 202,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

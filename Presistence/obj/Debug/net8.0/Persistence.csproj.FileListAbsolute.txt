@@ -1,0 +1,17 @@
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\bin\Debug\net8.0\Persistence.deps.json
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\bin\Debug\net8.0\Persistence.runtimeconfig.json
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\bin\Debug\net8.0\Persistence.dll
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\bin\Debug\net8.0\Persistence.pdb
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\bin\Debug\net8.0\Store.Domain.dll
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\bin\Debug\net8.0\Store.Domain.pdb
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.csproj.AssemblyReference.cache
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.AssemblyInfoInputs.cache
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.AssemblyInfo.cs
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.csproj.CoreCompileInputs.cache
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persiste.61C28332.Up2Date
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.dll
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\refint\Persistence.dll
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.pdb
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\Persistence.genruntimeconfig.cache
+D:\Route\Back-End\C#\WebAPI\Store\Presistence\obj\Debug\net8.0\ref\Persistence.dll
